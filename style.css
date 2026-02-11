@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+}
+
+nav {
+    background-color: #ec33cd;
+    padding: 10px;
+}
+
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: #ec33cd;
+    display: flex; /* macht das Menü horizontal */
+}
+
+.menu > li {
+    position: relative; /* wichtig für Dropdown */
+}
+
+.menu a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background-color: #ec33cd;
+}
+
+/* Untermenü verstecken */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: #ec33cd;
+    min-width: 150px;
+}
+
+/* Untermenü anzeigen bei Hover */
+.menu li:hover .submenu {
+    display: block;
+}
+
+.submenu li a {
+    padding: 10px 15px;
+}
